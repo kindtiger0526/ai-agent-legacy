@@ -1,0 +1,71 @@
+{
+  "language": "korean",
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Bash(git status*)",
+      "PowerShell(git status*)",
+      "Bash(git diff*)",
+      "PowerShell(git diff*)",
+      "Bash(git log*)",
+      "PowerShell(git log*)",
+      "Bash(git show*)",
+      "PowerShell(git show*)",
+
+      "Edit(notes/**)",
+      "Write(notes/**)"
+    ],
+    "ask": [
+      "Edit(requirements/**)",
+      "Write(requirements/**)",
+      "Edit(.claude/**)",
+      "Write(.claude/**)",
+
+      "Bash(*pip install*)",
+      "PowerShell(*pip install*)",
+      "Bash(*kituv.py*)",
+      "PowerShell(*kituv.py*)",
+      "Bash(*-m venv*)",
+      "PowerShell(*-m venv*)",
+
+      "Bash(git checkout*)",
+      "PowerShell(git checkout*)",
+      "Bash(git restore*)",
+      "PowerShell(git restore*)"
+    ],
+    "deny": [
+      "Edit(tests/expected/**)",
+      "Write(tests/expected/**)",
+      "Bash(*tests/expected*)",
+      "PowerShell(*tests/expected*)",
+      "PowerShell(*tests\\expected*)",
+
+      "Edit(.venv/**)",
+      "Write(.venv/**)",
+      "Bash(*pip uninstall*)",
+      "PowerShell(*pip uninstall*)",
+      "Bash(*pip3 install*)",
+      "PowerShell(*pip3 install*)",
+      "Bash(*bootstrap.py*)",
+      "PowerShell(*bootstrap.py*)",
+
+      "Bash(*manage.py migrate*)",
+      "PowerShell(*manage.py migrate*)",
+      "Bash(*load_initial_data*)",
+      "PowerShell(*load_initial_data*)",
+      "Bash(*update_index*)",
+      "PowerShell(*update_index*)",
+      "Bash(*loaddata*)",
+      "PowerShell(*loaddata*)",
+      "Bash(*flush*)",
+      "PowerShell(*flush*)",
+
+      "Bash(git push*)",
+      "PowerShell(git push*)",
+      "Bash(git reset --hard*)",
+      "PowerShell(git reset --hard*)",
+      "Bash(git clean*)",
+      "PowerShell(git clean*)"
+    ]
+  }
+}
