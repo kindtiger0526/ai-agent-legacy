@@ -77,7 +77,7 @@
 20. 비운 값으로 보낸다 → 감사 화면이 뜨지 않고 폼이 다시 나오며 "This field is required."가 보인다
 
 ## 7. 외부 연동 API (요청)
-21. `/api/v2/pages/`를 연다 → 항목 30개, 항목마다 키는 id · meta · title이다. 첫 항목은 "Welcome to the Wagtail Bakery!"(id 60, base.HomePage, slug home), 이어서 Breads · Anadama · Anpan · Appam …
+21. `/api/v2/pages/`를 연다 → 전체 30개(`meta.total_count`; 한 번에 20개씩 주고 `limit`은 20까지만 받는다 — 21~30번째는 `offset=20`으로), 항목마다 키는 id · meta · title이다. 첫 항목은 "Welcome to the Wagtail Bakery!"(id 60, base.HomePage, slug home), 이어서 Breads · Anadama · Anpan · Appam …
 22. 항목의 meta에는 type · detail_url · html_url · slug · first_published_at · locale이 있다. 주소 값은 `http://127.0.0.1:8000/…`로 나온다
 23. `/api/v2/pages/?type=…`으로 거른다 → breads.BreadPage 11개, blog.BlogPage 6개, locations.LocationPage 6개
 24. `/api/v2/images/`를 연다 → 37개(키 id · meta · title). `/api/v2/documents/`는 0개다
@@ -89,3 +89,55 @@
 26. 홈에 대표 섹션 셋이 나온다 → Breads(Anadama · Anpan · Appam · Arepa), Locations(Hof · Reykjavik · Vik), Blog(Tracking Wild Yeast · Bread and Circuses · The Great Icelandic Baking Show · The Joy of (Baking) Soda · The Greatest Thing Since Sliced Bread · Desserts with Benefits)
 27. 화면 아래에 푸터가 나온다 → "Copyright … The Wagtail Bakery, 2019. All rights reserved."와 문구 "If you read a lot you're well read / If you eat a lot you're well bread."
 28. `/gallery/` · `/about/`을 연다 → 200으로 열린다. `/sitemap.xml`은 200, XML(`application/xml`)이다
+
+---
+
+# 테스트 계획 (4부 · 기능 고정 2단계)
+
+위 28줄마다 **무엇을 확인하나**와 **무슨 데이터를 넣나**를 정한다. 줄 하나가 테스트 하나이고, 이름은 `test_<줄번호 두 자리>_<이름>`이다(예: `test_04_blog_order`).
+
+## 모든 테스트에 같은 것
+- **테스트 DB**: 원본 서버와 같은 예제 데이터를 넣는다 — `bakerydemo/base/fixtures/bakerydemo.json`을 `loaddata` 하고, 검색을 위해 `update_index`까지 한다(`load_initial_data.py`가 하는 일과 같다). 실제 `bakerydemodb`는 쓰지 않는다.
+- **확인 방식**: 응답에서 유저가 보는 **글 · 순서 · 링크**만 뽑아 견준다. HTML 태그 · 클래스 · 속성은 보지 않는다. 예외는 API(JSON이라 키와 값을 그대로 본다)와 상태 코드 · 이동(302)이다.
+- **기대값**: 원본(태그 `legacy-start` + `.venv`)의 실제 응답에서 꺼내 `tests/expected/`에 파일로 둔다. 테스트 코드에 값을 직접 적지 않는다. 위 28줄의 값은 그 출처를 미리 확인한 것이다.
+- **시각 고정**: 영업 상태는 `locations/models.py:185`의 `datetime.now()`를 고정해 확인한다(수 12:00 = 2026-12-09 12:00, 일 12:00 = 2026-12-13 12:00, 수 03:00 = 2026-12-09 03:00).
+- **DB에 기록이 남는 줄**(14~17 검색 → `Query` 기록, 19 문의 → 메일): 테스트 DB에서만 돈다. 메일은 테스트용 메일함(`mail.outbox`)이 받는다.
+- **버그는 지킨다**: 11 · 16(매장은 화면 제목으로 찾는다), 9(목록이 이름 거꾸로), 9의 Bhakri · Appam(목록과 상세의 Origin이 다르다)은 원본 그대로 기대값에 넣는다.
+
+## 줄마다 확인할 결과와 넣을 데이터
+
+| 줄 | 확인할 결과 (유저가 보는 것) | 넣을 데이터 | 기대값 파일 |
+|---|---|---|---|
+| 1 | `/`의 제목 글, 위 메뉴 글 여섯과 그 순서 | 예제 데이터 | `menu.json` |
+| 2 | 메뉴 여섯 주소가 모두 200 | 예제 데이터 | `menu.json` |
+| 3 | **테스트하지 않는다.** 서버 응답으로는 단추 마크업까지만 보이고 이는 HTML 세부라서다. 열림은 브라우저에서 눈으로 | — | — |
+| 4 | `/blog/`의 글 제목 여섯과 순서, 게시일 글 | 예제 데이터(글 6, 게시일 서로 다름) | `blog.json` |
+| 5 | 목록과 상세에서 게시일 · 글쓴이 글(wild-yeast: Roberta Johnson, Jan. 12, 2019) | 예제 데이터 | `blog.json` |
+| 6 | `/blog/`의 태그 글 여덟 | 예제 데이터(태그 8) | `blog.json` |
+| 7 | 태그 여덟 각각의 `/blog/tags/<태그>/`: 남는 글 제목 목록(순서 포함)과 "Viewing all blog posts by" | 예제 데이터 | `blog.json` |
+| 8 | `/blog/tags/nosuchtag/`: 302, 이동 주소 `/blog/`, 이동한 화면에 글 여섯 + 안내 글 | 예제 데이터 | `blog.json` |
+| 9 | `/breads/`의 빵 11개: 이름 순서, 빵마다 Origin · Type 글 | 예제 데이터(빵 11) | `breads.json` |
+| 10 | `/breads/bolani/` 상세의 제목 · Origin · Type. Bhakri · Appam도 같이 본다(상세가 목록과 다르다) | 예제 데이터 | `breads.json` |
+| 11 | `/locations/` 여섯 주소가 각각 열리고 화면 제목이 위 표와 같다 | 예제 데이터(매장 6) | `locations.json` |
+| 12 | 상세의 "Opening hours" 요일별 글(akranes · wellington · london을 대표로, 쉬는 날 Closed) | 예제 데이터 | `locations.json` |
+| 13 | 시각 셋(수 12:00 · 일 12:00 · 수 03:00)마다 매장 여섯의 영업 상태 문구 | 예제 데이터 + 시각 고정 | `locations.json` |
+| 14 | 검색어(bread · yeast · Akranes · Reykjavik · Hofn · Höfn · Vik · Hof · Selfoss · cake)마다 결과 주소 목록 | 예제 데이터 + `update_index` | `search.json` |
+| 15 | zzzqq · Wagtail → "No results found" | 같음 | `search.json` |
+| 16 | London · Wellington · New York → "No results found"(원본의 동작) | 같음 | `search.json` |
+| 17 | `/search/`(검색어 없음) → 결과 없음, "No results found" 글도 없음 | 같음 | `search.json` |
+| 18 | `/contact-us/`의 입력칸 이름 다섯과 purpose의 고르는 값 셋 | 예제 데이터 | `contact.json` |
+| 19 | 올바른 값(다섯 칸 모두)을 POST → "Thanks!" · "We've received your message…" 글(메일은 화면에 보이지 않아 위 「제외한 것」에 따라 보지 않는다) | 예제 데이터 + 올바른 제출 값 | `contact.json` |
+| 20 | 빈 값 POST → 감사 글 없음, 폼 다시, "This field is required." | 같음 | `contact.json` |
+| 21 | `/api/v2/pages/`: 항목 30, 항목 키(id · meta · title), 첫 항목과 이어지는 제목 순서 | 예제 데이터 | `api.json` |
+| 22 | 항목 meta의 키 여섯과 주소 값(`http://127.0.0.1:8000/…`) | 예제 데이터(사이트 호스트 값 포함) | `api.json` |
+| 23 | `?type=…` 셋의 개수 11 · 6 · 6 | 예제 데이터 | `api.json` |
+| 24 | `/api/v2/images/` 37(키 id · meta · title), `/api/v2/documents/` 0 | 예제 데이터(이미지 37) | `api.json` |
+| 25 | DB 쪽 수: 페이지 31 · 이미지 37 | 예제 데이터 | `api.json` |
+| 26 | 홈의 섹션 셋과 각 항목 제목 | 예제 데이터 | `home.json` |
+| 27 | 푸터의 저작권 글과 문구 두 줄 | 예제 데이터 | `home.json` |
+| 28 | `/gallery/` · `/about/` 200, `/sitemap.xml` 200 + `application/xml` | 예제 데이터 | `home.json` |
+
+## 정해 둔 것과 걸리는 것
+- **빵 이미지 파일이 없다**: 예제 데이터의 이미지 행은 있어도 파일은 테스트 환경에 없을 수 있다. 화면 글에는 영향이 없을 것으로 보나 직접 확인하지 못했다(추측). 만들 때 확인한다.
+- **API 주소 값**: `127.0.0.1:8000`이 예제 데이터의 Site 설정에서 오는지, 테스트 호스트에 따라 바뀌는지는 만들 때 확인한다. 바뀌면 Site를 원본 값에 맞춘다.
+- **파일 쓰기**: `tests/expected/`는 권한 파일이 막고 있어 3단계에서 기대값을 쓸 때 정해야 한다.

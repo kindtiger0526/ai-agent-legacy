@@ -1,0 +1,197 @@
+{
+  "location_titles": {
+    "akranes": {
+      "status": 200,
+      "h1": [
+        "Akranes"
+      ]
+    },
+    "new-york": {
+      "status": 200,
+      "h1": [
+        "Hof"
+      ]
+    },
+    "hofn": {
+      "status": 200,
+      "h1": [
+        "Höfn"
+      ]
+    },
+    "reykjavik": {
+      "status": 200,
+      "h1": [
+        "Reykjavik"
+      ]
+    },
+    "wellington": {
+      "status": 200,
+      "h1": [
+        "Selfoss"
+      ]
+    },
+    "london": {
+      "status": 200,
+      "h1": [
+        "Vik"
+      ]
+    }
+  },
+  "location_hours": {
+    "akranes": {
+      "heading": [
+        "Opening hours",
+        "Address"
+      ],
+      "hours": [
+        "MON : 9 a.m. - 6 p.m.",
+        "TUES : 9 a.m. - 8 p.m.",
+        "WED : 6 a.m. - 6 p.m.",
+        "THUR : 9 a.m. - 10 p.m.",
+        "FRI : 9 a.m. - 6 p.m.",
+        "SAT : 9 a.m. - 1 p.m.",
+        "SUN : Closed"
+      ]
+    },
+    "new-york": {
+      "heading": [
+        "Opening hours",
+        "Address",
+        "Never say no to more"
+      ],
+      "hours": [
+        "MON : 8 a.m. - 6 p.m.",
+        "TUES : 8 a.m. - 8 p.m.",
+        "WED : 8 a.m. - 8 p.m.",
+        "THUR : 8 a.m. - 5 p.m.",
+        "FRI : 8 a.m. - 5 p.m.",
+        "SAT : Closed",
+        "SUN : Closed"
+      ]
+    },
+    "hofn": {
+      "heading": [
+        "Opening hours",
+        "Address"
+      ],
+      "hours": [
+        "MON : 9 a.m. - 6 p.m.",
+        "TUES : 9 a.m. - 8 p.m.",
+        "WED : 6 a.m. - 6 p.m.",
+        "THUR : 9 a.m. - 10 p.m.",
+        "FRI : 9 a.m. - 6 p.m.",
+        "SAT : 9 a.m. - 1 p.m.",
+        "SUN : Closed"
+      ]
+    },
+    "reykjavik": {
+      "heading": [
+        "Opening hours",
+        "Address"
+      ],
+      "hours": [
+        "MON : 9 a.m. - 6 p.m.",
+        "TUES : 9 a.m. - 8 p.m.",
+        "WED : 6 a.m. - 6 p.m.",
+        "THUR : 9 a.m. - 10 p.m.",
+        "FRI : 9 a.m. - 6 p.m.",
+        "SAT : 9 a.m. - 1 p.m.",
+        "SUN : Closed"
+      ]
+    },
+    "wellington": {
+      "heading": [
+        "Opening hours",
+        "Address",
+        "An awesome heading"
+      ],
+      "hours": [
+        "MON : 8 a.m. - 6 p.m.",
+        "TUES : Closed",
+        "WED : 9 a.m. - 6 p.m.",
+        "THUR : 9 a.m. - 6 p.m.",
+        "FRI : 9 a.m. - 6 p.m.",
+        "SAT : 7 a.m. - 1 p.m.",
+        "SUN : Closed"
+      ]
+    },
+    "london": {
+      "heading": [
+        "Opening hours",
+        "Address",
+        "Now with sugar"
+      ],
+      "hours": [
+        "MON : 6 a.m. - 8 p.m.",
+        "TUES : 5 a.m. - 9 p.m.",
+        "WED : 8 a.m. - 6 p.m.",
+        "THUR : 7 a.m. - 7 p.m.",
+        "FRI : Closed",
+        "SAT : 7 a.m. - 7 p.m.",
+        "SUN : 9 a.m. - noon"
+      ]
+    }
+  },
+  "location_open": {
+    "wed_1200": {
+      "akranes": [
+        "This location is currently open"
+      ],
+      "new-york": [
+        "This location is currently open"
+      ],
+      "hofn": [
+        "This location is currently open"
+      ],
+      "reykjavik": [
+        "This location is currently open"
+      ],
+      "wellington": [
+        "This location is currently open"
+      ],
+      "london": [
+        "This location is currently open"
+      ]
+    },
+    "sun_1200": {
+      "akranes": [
+        "Sorry, this location is currently closed"
+      ],
+      "new-york": [
+        "Sorry, this location is currently closed"
+      ],
+      "hofn": [
+        "Sorry, this location is currently closed"
+      ],
+      "reykjavik": [
+        "Sorry, this location is currently closed"
+      ],
+      "wellington": [
+        "Sorry, this location is currently closed"
+      ],
+      "london": [
+        "This location is currently open"
+      ]
+    },
+    "wed_0300": {
+      "akranes": [
+        "Sorry, this location is currently closed"
+      ],
+      "new-york": [
+        "Sorry, this location is currently closed"
+      ],
+      "hofn": [
+        "Sorry, this location is currently closed"
+      ],
+      "reykjavik": [
+        "Sorry, this location is currently closed"
+      ],
+      "wellington": [
+        "Sorry, this location is currently closed"
+      ],
+      "london": [
+        "Sorry, this location is currently closed"
+      ]
+    }
+  }
+}

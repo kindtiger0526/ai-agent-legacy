@@ -1,0 +1,175 @@
+{
+  "search": {
+    "bread": {
+      "status": 200,
+      "titles": [
+        "Blog post: Bread and Circuses",
+        "Blog post: The Great Icelandic Baking Show",
+        "Blog post: The Greatest Thing Since Sliced Bread",
+        "Blog post: The Joy of (Baking) Soda",
+        "Bread Bagel",
+        "Bread Black bread"
+      ],
+      "links": [
+        "/blog/bread-circuses/",
+        "/blog/icelandic-baking/",
+        "/blog/joy-baking-soda/",
+        "/blog/sliced-bread/",
+        "/breads/bagel/",
+        "/breads/black-bread/"
+      ],
+      "message": []
+    },
+    "yeast": {
+      "status": 200,
+      "titles": [
+        "Blog post: Tracking Wild Yeast"
+      ],
+      "links": [
+        "/blog/wild-yeast/"
+      ],
+      "message": []
+    },
+    "Akranes": {
+      "status": 200,
+      "titles": [
+        "Bread Bazin",
+        "Location: Akranes"
+      ],
+      "links": [
+        "/breads/bazin/",
+        "/locations/akranes/"
+      ],
+      "message": []
+    },
+    "Reykjavik": {
+      "status": 200,
+      "titles": [
+        "Location: Reykjavik"
+      ],
+      "links": [
+        "/locations/reykjavik/"
+      ],
+      "message": []
+    },
+    "Hofn": {
+      "status": 200,
+      "titles": [
+        "Location: Höfn"
+      ],
+      "links": [
+        "/locations/hofn/"
+      ],
+      "message": []
+    },
+    "Höfn": {
+      "status": 200,
+      "titles": [
+        "Location: Höfn"
+      ],
+      "links": [
+        "/locations/hofn/"
+      ],
+      "message": []
+    },
+    "Vik": {
+      "status": 200,
+      "titles": [
+        "Location: Vik"
+      ],
+      "links": [
+        "/locations/london/"
+      ],
+      "message": []
+    },
+    "Hof": {
+      "status": 200,
+      "titles": [
+        "Location: Hof"
+      ],
+      "links": [
+        "/locations/new-york/"
+      ],
+      "message": []
+    },
+    "Selfoss": {
+      "status": 200,
+      "titles": [
+        "Location: Selfoss"
+      ],
+      "links": [
+        "/locations/wellington/"
+      ],
+      "message": []
+    },
+    "cake": {
+      "status": 200,
+      "titles": [
+        "Blog post: Desserts with Benefits",
+        "Blog post: The Greatest Thing Since Sliced Bread",
+        "Location: Akranes",
+        "Location: Hof",
+        "Location: Höfn",
+        "Location: Reykjavik",
+        "Location: Selfoss",
+        "Location: Vik"
+      ],
+      "links": [
+        "/blog/desserts-benefits/",
+        "/blog/sliced-bread/",
+        "/locations/akranes/",
+        "/locations/hofn/",
+        "/locations/london/",
+        "/locations/new-york/",
+        "/locations/reykjavik/",
+        "/locations/wellington/"
+      ],
+      "message": []
+    },
+    "zzzqq": {
+      "status": 200,
+      "titles": [],
+      "links": [],
+      "message": [
+        "No results found"
+      ]
+    },
+    "Wagtail": {
+      "status": 200,
+      "titles": [],
+      "links": [],
+      "message": [
+        "No results found"
+      ]
+    },
+    "London": {
+      "status": 200,
+      "titles": [],
+      "links": [],
+      "message": [
+        "No results found"
+      ]
+    },
+    "Wellington": {
+      "status": 200,
+      "titles": [],
+      "links": [],
+      "message": [
+        "No results found"
+      ]
+    },
+    "New York": {
+      "status": 200,
+      "titles": [],
+      "links": [],
+      "message": [
+        "No results found"
+      ]
+    }
+  },
+  "search_empty": {
+    "status": 200,
+    "no_results_text": [],
+    "links": []
+  }
+}

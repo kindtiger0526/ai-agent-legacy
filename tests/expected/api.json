@@ -1,0 +1,336 @@
+{
+  "api_pages": {
+    "status": 200,
+    "default_total_count": 30,
+    "default_count": 20,
+    "item_keys": [
+      "id",
+      "meta",
+      "title"
+    ],
+    "total_count": 30,
+    "count": 30,
+    "items": [
+      [
+        60,
+        "Welcome to the Wagtail Bakery!",
+        "base.HomePage",
+        "home"
+      ],
+      [
+        3,
+        "Breads",
+        "breads.BreadsIndexPage",
+        "breads"
+      ],
+      [
+        34,
+        "Anadama",
+        "breads.BreadPage",
+        "anadama-bread"
+      ],
+      [
+        35,
+        "Anpan",
+        "breads.BreadPage",
+        "anpan"
+      ],
+      [
+        36,
+        "Appam",
+        "breads.BreadPage",
+        "appam-hoppers"
+      ],
+      [
+        37,
+        "Arepa",
+        "breads.BreadPage",
+        "arepa"
+      ],
+      [
+        39,
+        "Bagel",
+        "breads.BreadPage",
+        "bagel"
+      ],
+      [
+        40,
+        "Baguette",
+        "breads.BreadPage",
+        "baguette-french-stick-french-bread"
+      ],
+      [
+        42,
+        "Bammy",
+        "breads.BreadPage",
+        "bammy"
+      ],
+      [
+        49,
+        "Bazin",
+        "breads.BreadPage",
+        "bazin"
+      ],
+      [
+        53,
+        "Bhakri",
+        "breads.BreadPage",
+        "bhakri"
+      ],
+      [
+        57,
+        "Black bread",
+        "breads.BreadPage",
+        "black-bread"
+      ],
+      [
+        59,
+        "Bolani",
+        "breads.BreadPage",
+        "bolani"
+      ],
+      [
+        63,
+        "Locations",
+        "locations.LocationsIndexPage",
+        "locations"
+      ],
+      [
+        64,
+        "Hof",
+        "locations.LocationPage",
+        "new-york"
+      ],
+      [
+        65,
+        "Reykjavik",
+        "locations.LocationPage",
+        "reykjavik"
+      ],
+      [
+        66,
+        "Vik",
+        "locations.LocationPage",
+        "london"
+      ],
+      [
+        67,
+        "Selfoss",
+        "locations.LocationPage",
+        "wellington"
+      ],
+      [
+        78,
+        "Höfn",
+        "locations.LocationPage",
+        "hofn"
+      ],
+      [
+        79,
+        "Akranes",
+        "locations.LocationPage",
+        "akranes"
+      ],
+      [
+        61,
+        "Blog",
+        "blog.BlogIndexPage",
+        "blog"
+      ],
+      [
+        62,
+        "Tracking Wild Yeast",
+        "blog.BlogPage",
+        "wild-yeast"
+      ],
+      [
+        68,
+        "Bread and Circuses",
+        "blog.BlogPage",
+        "bread-circuses"
+      ],
+      [
+        72,
+        "The Great Icelandic Baking Show",
+        "blog.BlogPage",
+        "icelandic-baking"
+      ],
+      [
+        73,
+        "The Joy of (Baking) Soda",
+        "blog.BlogPage",
+        "joy-baking-soda"
+      ],
+      [
+        74,
+        "The Greatest Thing Since Sliced Bread",
+        "blog.BlogPage",
+        "sliced-bread"
+      ],
+      [
+        77,
+        "Desserts with Benefits",
+        "blog.BlogPage",
+        "desserts-benefits"
+      ],
+      [
+        70,
+        "Gallery",
+        "base.GalleryPage",
+        "gallery"
+      ],
+      [
+        69,
+        "Contact Us",
+        "base.FormPage",
+        "contact-us"
+      ],
+      [
+        76,
+        "About",
+        "base.StandardPage",
+        "about"
+      ]
+    ]
+  },
+  "api_meta": {
+    "meta_keys": [
+      "detail_url",
+      "first_published_at",
+      "html_url",
+      "locale",
+      "slug",
+      "type"
+    ],
+    "first_meta": {
+      "type": "base.HomePage",
+      "detail_url": "http://127.0.0.1:8000/api/v2/pages/60/",
+      "html_url": "http://127.0.0.1:8000/",
+      "slug": "home",
+      "first_published_at": "2019-02-10T16:24:31.388000Z",
+      "locale": "en"
+    },
+    "detail_urls": [
+      "http://127.0.0.1:8000/api/v2/pages/60/",
+      "http://127.0.0.1:8000/api/v2/pages/3/",
+      "http://127.0.0.1:8000/api/v2/pages/34/",
+      "http://127.0.0.1:8000/api/v2/pages/35/",
+      "http://127.0.0.1:8000/api/v2/pages/36/",
+      "http://127.0.0.1:8000/api/v2/pages/37/",
+      "http://127.0.0.1:8000/api/v2/pages/39/",
+      "http://127.0.0.1:8000/api/v2/pages/40/",
+      "http://127.0.0.1:8000/api/v2/pages/42/",
+      "http://127.0.0.1:8000/api/v2/pages/49/",
+      "http://127.0.0.1:8000/api/v2/pages/53/",
+      "http://127.0.0.1:8000/api/v2/pages/57/",
+      "http://127.0.0.1:8000/api/v2/pages/59/",
+      "http://127.0.0.1:8000/api/v2/pages/63/",
+      "http://127.0.0.1:8000/api/v2/pages/64/",
+      "http://127.0.0.1:8000/api/v2/pages/65/",
+      "http://127.0.0.1:8000/api/v2/pages/66/",
+      "http://127.0.0.1:8000/api/v2/pages/67/",
+      "http://127.0.0.1:8000/api/v2/pages/78/",
+      "http://127.0.0.1:8000/api/v2/pages/79/",
+      "http://127.0.0.1:8000/api/v2/pages/61/",
+      "http://127.0.0.1:8000/api/v2/pages/62/",
+      "http://127.0.0.1:8000/api/v2/pages/68/",
+      "http://127.0.0.1:8000/api/v2/pages/72/",
+      "http://127.0.0.1:8000/api/v2/pages/73/",
+      "http://127.0.0.1:8000/api/v2/pages/74/",
+      "http://127.0.0.1:8000/api/v2/pages/77/",
+      "http://127.0.0.1:8000/api/v2/pages/70/",
+      "http://127.0.0.1:8000/api/v2/pages/69/",
+      "http://127.0.0.1:8000/api/v2/pages/76/"
+    ],
+    "html_urls": [
+      "http://127.0.0.1:8000/",
+      "http://127.0.0.1:8000/breads/",
+      "http://127.0.0.1:8000/breads/anadama-bread/",
+      "http://127.0.0.1:8000/breads/anpan/",
+      "http://127.0.0.1:8000/breads/appam-hoppers/",
+      "http://127.0.0.1:8000/breads/arepa/",
+      "http://127.0.0.1:8000/breads/bagel/",
+      "http://127.0.0.1:8000/breads/baguette-french-stick-french-bread/",
+      "http://127.0.0.1:8000/breads/bammy/",
+      "http://127.0.0.1:8000/breads/bazin/",
+      "http://127.0.0.1:8000/breads/bhakri/",
+      "http://127.0.0.1:8000/breads/black-bread/",
+      "http://127.0.0.1:8000/breads/bolani/",
+      "http://127.0.0.1:8000/locations/",
+      "http://127.0.0.1:8000/locations/new-york/",
+      "http://127.0.0.1:8000/locations/reykjavik/",
+      "http://127.0.0.1:8000/locations/london/",
+      "http://127.0.0.1:8000/locations/wellington/",
+      "http://127.0.0.1:8000/locations/hofn/",
+      "http://127.0.0.1:8000/locations/akranes/",
+      "http://127.0.0.1:8000/blog/",
+      "http://127.0.0.1:8000/blog/wild-yeast/",
+      "http://127.0.0.1:8000/blog/bread-circuses/",
+      "http://127.0.0.1:8000/blog/icelandic-baking/",
+      "http://127.0.0.1:8000/blog/joy-baking-soda/",
+      "http://127.0.0.1:8000/blog/sliced-bread/",
+      "http://127.0.0.1:8000/blog/desserts-benefits/",
+      "http://127.0.0.1:8000/gallery/",
+      "http://127.0.0.1:8000/contact-us/",
+      "http://127.0.0.1:8000/about/"
+    ]
+  },
+  "api_types": {
+    "breads.BreadPage": 11,
+    "blog.BlogPage": 6,
+    "locations.LocationPage": 6
+  },
+  "api_images_documents": {
+    "images_total": 37,
+    "images_count": 37,
+    "image_keys": [
+      "id",
+      "meta",
+      "title"
+    ],
+    "image_titles": [
+      "Roberta Johnson",
+      "Breads 1",
+      "Breads 2",
+      "Breads 3",
+      "Breads 4",
+      "Breads 5",
+      "Breads 6",
+      "Yeast",
+      "Bedouins",
+      "Ølandshvedebrød",
+      "Soda Bread",
+      "Sandwich Bread",
+      "Anadama_bread",
+      "Appam",
+      "Arepa",
+      "Bagel",
+      "Baguette",
+      "Bammies",
+      "Bazin",
+      "Bunanpankatori",
+      "Belgian Waffle",
+      "Afghan Bolani",
+      "Misc Breads",
+      "Rye Bread",
+      "Bhakri",
+      "Sprint Crew",
+      "Baking Soda",
+      "Boston Cream Pie",
+      "Image by Ævar Guðmundsson",
+      "Image by Sverrir Thorolfsson",
+      "Glacier descending near Hof",
+      "Old buildings above Vik",
+      "Höfn from above",
+      "Akranes",
+      "Muddy Waters",
+      "Olivia Ava",
+      "Lightnin' Hopkins"
+    ],
+    "documents_total": 0
+  },
+  "data_counts": {
+    "pages": 31,
+    "images": 37
+  }
+}

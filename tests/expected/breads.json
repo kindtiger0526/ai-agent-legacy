@@ -1,0 +1,98 @@
+{
+  "bread_list": {
+    "status": 200,
+    "h1": [
+      "Breads"
+    ],
+    "cards": [
+      [
+        "Bolani Origin Afghanistan Type Flatbread",
+        "/breads/bolani/"
+      ],
+      [
+        "Black bread Origin Scandinavia Type Rye bread",
+        "/breads/black-bread/"
+      ],
+      [
+        "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+        "/breads/bhakri/"
+      ],
+      [
+        "Bazin Origin Libya Type Unleavened bread",
+        "/breads/bazin/"
+      ],
+      [
+        "Bammy Origin Jamaica Type Flatbread",
+        "/breads/bammy/"
+      ],
+      [
+        "Baguette Origin France Type Yeast bread",
+        "/breads/baguette-french-stick-french-bread/"
+      ],
+      [
+        "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+        "/breads/bagel/"
+      ],
+      [
+        "Arepa Origin South America (Northern) Type Cornbread",
+        "/breads/arepa/"
+      ],
+      [
+        "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+        "/breads/appam-hoppers/"
+      ],
+      [
+        "Anpan Origin Japan Type Sweet bun",
+        "/breads/anpan/"
+      ],
+      [
+        "Anadama Origin United States (New England) Type Yeast bread",
+        "/breads/anadama-bread/"
+      ]
+    ]
+  },
+  "bread_detail": {
+    "bolani": {
+      "status": 200,
+      "h1": [
+        "Bolani"
+      ],
+      "lines": [
+        "Bolani",
+        "Perakai is made for special occasions like birthday parties, engagement parties or holidays.",
+        "Origin",
+        "Afghanistan",
+        "Type",
+        "Flatbread"
+      ]
+    },
+    "bhakri": {
+      "status": 200,
+      "h1": [
+        "Bhakri"
+      ],
+      "lines": [
+        "Bhakri",
+        "Bhakri is a round flat unleavened bread often used in the cuisine of the state of mainly Maharashtra, but also in Gujarat.",
+        "Origin",
+        "India Pakistan",
+        "Type",
+        "Unleavened Flatbread"
+      ]
+    },
+    "appam-hoppers": {
+      "status": 200,
+      "h1": [
+        "Appam"
+      ],
+      "lines": [
+        "Appam",
+        "Appam is a type of pancake made with fermented rice batter and coconut milk. It is a common food in Kerala, Tamil Nadu and Sri Lanka. It is eaten most frequently for breakfast or dinner.",
+        "Origin",
+        "India (Kerala) Sri Lanka",
+        "Type",
+        "Varies widely"
+      ]
+    }
+  }
+}
